@@ -13,6 +13,8 @@ This chapter covers robust error handling with exceptions and managing persisten
 ## Files in this Chapter
 - `file_handling.py`: Demonstrates file modes ('r', 'w', 'a'), line-by-line streaming, pointer manipulation (tell/seek), and cleanup.
 - `file_handling.md`: 10-section comprehensive guide on file modes, the 'with' context manager, pointer offsets, and practice questions.
+- `json_handling.py`: Serialization (dump/dumps), deserialization (load/loads), hotel booking records, formatting, and JSONDecodeError handling.
+- `json_handling.md`: 10-section guide on JSON data type mappings, core API functions, comparison with pickle, and common mistakes.
 - `exception_handling.py`: Demonstrates division error handling, multiple exception catching, full try-else-finally flow, raising errors, and custom exceptions.
 - `exception_handling.md`: 10-section study notes on exception hierarchies, cleanup safety, best practices, and practice questions.
 
