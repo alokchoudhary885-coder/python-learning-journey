@@ -15,6 +15,15 @@ This chapter provides a comprehensive exploration of Python functions, functiona
   - `filter()`: Extracting elements matching criteria
   - `reduce()`: Cumulative aggregation using `functools`
 - **Recursion:** Base cases, recursive cases, and call stack unwinding
+- **Iterators & Generators:**
+  - Iterable vs Iterator protocol (`__iter__`, `__next__`, `StopIteration`)
+  - Custom iterator classes (`Countdown`)
+  - Generator functions, `yield` keyword, state suspension, and resume mechanics
+  - Memory profiling comparison (`sys.getsizeof` on list vs generator)
+  - Generator expressions vs list comprehensions
+  - Infinite sequences (Fibonacci stream)
+  - Streaming data processing pipelines (Unix-pipe style log processing)
+  - Advanced coroutines with `send()` and `close()`
 - **Decorators & Higher-Order Functions:**
   - First-class function principles (passing and returning functions)
   - The `@` syntactic sugar vs manual wrapper calls
@@ -56,11 +65,13 @@ This chapter provides a comprehensive exploration of Python functions, functiona
 - `formatting_module.py`: Text, header, and currency formatting utility module.
 - `multiple_modules_demo.py`: Orchestrating calculations and formatting across multiple modules.
 - `recursion.py`: Clean recursive factorial implementation with formula expansion.
+- `generators_and_iterators.py`: Complete guide to iteration protocol, custom iterators, generators, `yield`, memory profiling, infinite streams, and pipelines.
 - `decorators.py`: Comprehensive decorator masterclass covering closures, `@functools.wraps`, timer, logger, parameterized decorators, and RBAC auth.
 - `assignment.py`: Nine progressive practical assignments covering all concepts with solutions.
 
 ### Topic-Specific Study & Revision Notes
 - `notes.md`: Chapter-wide synthesis notes and index.
+- `generators_and_iterators.md`: 10-section masterclass on Python iterators, generators, lazy evaluation, memory efficiency, and 5 practice Q&As.
 - `decorators.md`: 10-section masterclass guide on Python decorators, `@functools.wraps`, syntax sugar, and 5 practice Q&As.
 - `map_function.md`: 10-section guide on `map()` with Q&A.
 - `reduce_function.md`: 10-section guide on `reduce()` with Q&A.

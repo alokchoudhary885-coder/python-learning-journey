@@ -84,6 +84,8 @@ python-learning-journey/
 │   ├── multiple_modules_demo.py
 │   ├── special_variables.py
 │   ├── recursion.py
+│   ├── generators_and_iterators.py
+│   ├── generators_and_iterators.md
 │   ├── decorators.py
 │   ├── decorators.md
 │   ├── pattern.py
