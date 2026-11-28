@@ -15,6 +15,13 @@ This chapter provides a comprehensive exploration of Python functions, functiona
   - `filter()`: Extracting elements matching criteria
   - `reduce()`: Cumulative aggregation using `functools`
 - **Recursion:** Base cases, recursive cases, and call stack unwinding
+- **Decorators & Higher-Order Functions:**
+  - First-class function principles (passing and returning functions)
+  - The `@` syntactic sugar vs manual wrapper calls
+  - Decorating functions with arbitrary arguments (`*args`, `**kwargs`)
+  - Preserving function metadata with `@functools.wraps`
+  - Practical timers, audit loggers, and configurable decorators (`@repeat(times=3)`)
+  - Decorator chaining order and real-world Role-Based Access Control (RBAC)
 - **Python Modules & Imports:**
   - Defining custom modules (`my_module.py`) and importing them (`main.py`)
   - Built-in vs standard library vs third-party modules (`math`, `random`)
@@ -49,10 +56,12 @@ This chapter provides a comprehensive exploration of Python functions, functiona
 - `formatting_module.py`: Text, header, and currency formatting utility module.
 - `multiple_modules_demo.py`: Orchestrating calculations and formatting across multiple modules.
 - `recursion.py`: Clean recursive factorial implementation with formula expansion.
+- `decorators.py`: Comprehensive decorator masterclass covering closures, `@functools.wraps`, timer, logger, parameterized decorators, and RBAC auth.
 - `assignment.py`: Nine progressive practical assignments covering all concepts with solutions.
 
 ### Topic-Specific Study & Revision Notes
 - `notes.md`: Chapter-wide synthesis notes and index.
+- `decorators.md`: 10-section masterclass guide on Python decorators, `@functools.wraps`, syntax sugar, and 5 practice Q&As.
 - `map_function.md`: 10-section guide on `map()` with Q&A.
 - `reduce_function.md`: 10-section guide on `reduce()` with Q&A.
 - `why_not_lambda_everywhere.md`: 10-section analysis of `lambda` vs `def`.
