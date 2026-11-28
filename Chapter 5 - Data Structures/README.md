@@ -5,10 +5,10 @@ This chapter covers Python's built-in data structures (Lists, Tuples, Sets, and 
 ## Topics Covered
 - Lists: Creation, Indexing, Slicing, and Mutability
 - List Methods: `append`, `extend`, `insert`, `pop`, `remove`, `sort`, `reverse`
-- List Comprehensions: Filtering, Transformation, and Conditional expressions
-- Tuples: Immutability, packing, and unpacking (Up Next)
-- Sets: Unordered unique collections and mathematical set operations (Up Next)
-- Dictionaries: Key-value mapping and hash tables (Up Next)
+- Tuples: Immutability, packing, and unpacking
+- Sets: Unordered unique collections and mathematical set operations
+- Dictionaries: Key-value mapping and hash tables
+- Comprehensions: List, Dictionary, Set, Generator expressions, nested flattening, and ternary filtering
 
 ## Files in this Chapter
 - `list_operations.py`: Comprehensive runnable examples of indexing, slicing, methods, and comprehensions.
@@ -19,8 +19,11 @@ This chapter covers Python's built-in data structures (Lists, Tuples, Sets, and 
 - `sets_in_python.md`: 10-section study notes on Python Sets, $O(1)$ membership testing, and set math operations.
 - `dict_operations.py`: Dictionary operations, safe `.get()`, methods (`keys`, `values`, `items`, `update`), comprehensions, and nested JSON-like records.
 - `dictionaries_in_python.md`: 10-section study notes on Python Dictionaries, hash tables, $O(1)$ search, and methods reference.
+- `comprehensions.py`: Practical demonstrations of list, dictionary, set, and generator comprehensions, nested loops, and an automated student report card builder.
+- `comprehensions.md`: 10-section study notes on Python comprehensions, memory trade-offs, pitfalls, and practice Q&As.
 
 ## How to Run
 ```bash
 python list_operations.py
+python comprehensions.py
 ```

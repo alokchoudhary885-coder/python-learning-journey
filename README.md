@@ -102,7 +102,9 @@ python-learning-journey/
 │   ├── sets_in_python.md
 │   ├── set_operations.py
 │   ├── dictionaries_in_python.md
-│   └── dict_operations.py
+│   ├── dict_operations.py
+│   ├── comprehensions.md
+│   └── comprehensions.py
 ├── Chapter 6 - Object-Oriented Programming (OOP)/
 │   ├── README.md
 │   ├── oop_advantages.md
