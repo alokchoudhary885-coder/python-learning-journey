@@ -5,10 +5,10 @@ This chapter covers robust error handling with exceptions and managing persisten
 ## Topics Covered
 - Exceptions vs Syntax Errors
 - The `try`, `except`, `else`, and `finally` execution lifecycle
-- Handling multiple specific exception types
-- The `raise` keyword and custom user-defined exceptions
-- File Handling: `open()`, reading, writing, appending, and `with` context managers (Up Next)
-- JSON and CSV processing (Up Next)
+- Handling multiple specific exception types & built-in exceptions reference
+- The `raise` keyword, custom user-defined exceptions, exception chaining (`raise ... from ...`), assertions, and custom context managers (`__enter__`, `__exit__`, `@contextmanager`)
+- File Handling: `open()`, reading, writing, appending, pointer navigation (`tell`/`seek`), and `with` context managers
+- JSON and CSV processing (`json.dump`/`load`, `csv.reader`/`DictWriter`)
 
 ## Files in this Chapter
 - `file_handling.py`: Demonstrates file modes ('r', 'w', 'a'), line-by-line streaming, pointer manipulation (tell/seek), and cleanup.
@@ -19,8 +19,11 @@ This chapter covers robust error handling with exceptions and managing persisten
 - `csv_handling.md`: 10-section study notes on CSV processing, newline handling on Windows, and dict mapping.
 - `exception_handling.py`: Demonstrates division error handling, multiple exception catching, full try-else-finally flow, raising errors, and custom exceptions.
 - `exception_handling.md`: 10-section study notes on exception hierarchies, cleanup safety, best practices, and practice questions.
+- `advanced_exception_handling.py`: Demonstrates exception chaining (`from`), `from None`, re-raising, `assert`, custom context managers (`__enter__`/`__exit__`, `@contextmanager`), `traceback`, and safe ATM transaction processing.
+- `advanced_exception_handling.md`: 10-section advanced guide on exception chaining, assertions vs validation, context manager protocol, common pitfalls, and practice Q&As.
 
 ## How to Run
 ```bash
 python exception_handling.py
+python advanced_exception_handling.py
 ```

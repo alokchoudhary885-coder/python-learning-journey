@@ -136,6 +136,8 @@ python-learning-journey/
 │   ├── README.md
 │   ├── exception_handling.md
 │   ├── exception_handling.py
+│   ├── advanced_exception_handling.md
+│   ├── advanced_exception_handling.py
 │   ├── file_handling.md
 │   ├── file_handling.py
 │   ├── json_handling.md
