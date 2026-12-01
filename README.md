@@ -9,6 +9,7 @@ Welcome to my personal **Python Learning Journey** repository! This repository d
 - **Author:** Alok Choudhary
 - **Objective:** Master Python programming through theory notes, practical code examples, and coding assignments.
 - **Learning Style:** Simple, beginner-friendly explanations with clean, readable code and proper documentation.
+- **Complete Core Python Revision Notes (Chapters 0–7 up to Exception Handling):** [CORE_PYTHON_NOTES.md](CORE_PYTHON_NOTES.md)
 
 ---
 
@@ -17,6 +18,7 @@ Welcome to my personal **Python Learning Journey** repository! This repository d
 ```text
 python-learning-journey/
 ├── README.md
+├── CORE_PYTHON_NOTES.md
 ├── requirements.txt
 ├── run.py
 ├── Chapter 0 - Getting Started/
