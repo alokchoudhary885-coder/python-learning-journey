@@ -9,6 +9,7 @@ This chapter covers robust error handling with exceptions and managing persisten
 - The `raise` keyword, custom user-defined exceptions, exception chaining (`raise ... from ...`), assertions, and custom context managers (`__enter__`, `__exit__`, `@contextmanager`)
 - File Handling: `open()`, reading, writing, appending, pointer navigation (`tell`/`seek`), and `with` context managers
 - JSON and CSV processing (`json.dump`/`load`, `csv.reader`/`DictWriter`)
+- File system automation with `os`, `os.path`, and `pathlib.Path` (recursive `rglob`, metadata `stat()`, safe temp workspaces)
 
 ## Files in this Chapter
 - `file_handling.py`: Demonstrates file modes ('r', 'w', 'a'), line-by-line streaming, pointer manipulation (tell/seek), and cleanup.
@@ -21,6 +22,8 @@ This chapter covers robust error handling with exceptions and managing persisten
 - `exception_handling.md`: 10-section study notes on exception hierarchies, cleanup safety, best practices, and practice questions.
 - `advanced_exception_handling.py`: Demonstrates exception chaining (`from`), `from None`, re-raising, `assert`, custom context managers (`__enter__`/`__exit__`, `@contextmanager`), `traceback`, and safe ATM transaction processing.
 - `advanced_exception_handling.md`: 10-section advanced guide on exception chaining, assertions vs validation, context manager protocol, common pitfalls, and practice Q&As.
+- `os_and_pathlib.py`: Cross-platform path joining, decomposition, `mkdir`, `read_text`/`write_text`, recursive `rglob`, and extension breakdown inside `TemporaryDirectory`.
+- `os_and_pathlib.md`: 10-section guide comparing `os`/`os.path` and modern `pathlib.Path` with practice Q&As.
 
 ## How to Run
 ```bash

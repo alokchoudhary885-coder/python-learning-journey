@@ -145,7 +145,9 @@ python-learning-journey/
 │   ├── json_handling.md
 │   ├── json_handling.py
 │   ├── csv_handling.md
-│   └── csv_handling.py
+│   ├── csv_handling.py
+│   ├── os_and_pathlib.md
+│   └── os_and_pathlib.py
 └── Chapter 8 - NumPy/
     ├── README.md
     ├── numpy_introduction.md
