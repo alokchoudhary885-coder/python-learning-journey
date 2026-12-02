@@ -90,6 +90,8 @@ python-learning-journey/
 │   ├── generators_and_iterators.md
 │   ├── decorators.py
 │   ├── decorators.md
+│   ├── regular_expressions.py
+│   ├── regular_expressions.md
 │   ├── pattern.py
 │   ├── dsa.py
 │   ├── OoPs.py

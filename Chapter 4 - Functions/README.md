@@ -34,6 +34,7 @@ This chapter provides a comprehensive exploration of Python functions, functiona
 - **Python Modules & Imports:**
   - Defining custom modules (`my_module.py`) and importing them (`main.py`)
   - Built-in vs standard library vs third-party modules (`math`, `random`)
+  - Regular expressions (`re` module): `match`, `search`, `fullmatch`, `findall`, `finditer`, `sub`, named groups, and validation (`regular_expressions.py`)
   - Module aliasing with `as` (`module_aliasing.py`)
   - The actual Python import hierarchy: `sys.modules`, `sys.meta_path`, `sys.path`, finders, loaders, and preventing module shadowing (`import_hierarchy_demo.py`)
 
@@ -67,10 +68,12 @@ This chapter provides a comprehensive exploration of Python functions, functiona
 - `recursion.py`: Clean recursive factorial implementation with formula expansion.
 - `generators_and_iterators.py`: Complete guide to iteration protocol, custom iterators, generators, `yield`, memory profiling, infinite streams, and pipelines.
 - `decorators.py`: Comprehensive decorator masterclass covering closures, `@functools.wraps`, timer, logger, parameterized decorators, and RBAC auth.
+- `regular_expressions.py`: Practical guide to Python's `re` module (`search`, `match`, `fullmatch`, `findall`, named groups, `sub`, `split`, email/phone validation).
 - `assignment.py`: Nine progressive practical assignments covering all concepts with solutions.
 
 ### Topic-Specific Study & Revision Notes
 - `notes.md`: Chapter-wide synthesis notes and index.
+- `regular_expressions.md`: 10-section complete guide on regex metacharacters, raw strings, greedy vs lazy quantifiers, and practice Q&As.
 - `generators_and_iterators.md`: 10-section masterclass on Python iterators, generators, lazy evaluation, memory efficiency, and 5 practice Q&As.
 - `decorators.md`: 10-section masterclass guide on Python decorators, `@functools.wraps`, syntax sugar, and 5 practice Q&As.
 - `map_function.md`: 10-section guide on `map()` with Q&A.
