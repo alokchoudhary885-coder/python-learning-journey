@@ -46,7 +46,9 @@ python-learning-journey/
 │   ├── conditional_statements.md
 │   ├── conditional_statements.py
 │   ├── loops_and_iteration.md
-│   └── iterative_statements.py
+│   ├── iterative_statements.py
+│   ├── loop_patterns_and_algorithms.md
+│   └── loop_patterns_and_algorithms.py
 ├── Chapter 4 - Functions/
 │   ├── README.md
 │   ├── notes.md
