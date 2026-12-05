@@ -8,6 +8,7 @@ This chapter covers Python's built-in data structures (Lists, Tuples, Sets, and 
 - Tuples: Immutability, packing, and unpacking
 - Sets: Unordered unique collections and mathematical set operations
 - Dictionaries: Key-value mapping and hash tables
+- Strings: Immutability, slicing, cleaning/search methods, f-string formatting, and algorithms (`string_methods.py`)
 - Comprehensions: List, Dictionary, Set, Generator expressions, nested flattening, and ternary filtering
 
 ## Files in this Chapter
@@ -19,11 +20,14 @@ This chapter covers Python's built-in data structures (Lists, Tuples, Sets, and 
 - `sets_in_python.md`: 10-section study notes on Python Sets, $O(1)$ membership testing, and set math operations.
 - `dict_operations.py`: Dictionary operations, safe `.get()`, methods (`keys`, `values`, `items`, `update`), comprehensions, and nested JSON-like records.
 - `dictionaries_in_python.md`: 10-section study notes on Python Dictionaries, hash tables, $O(1)$ search, and methods reference.
+- `string_methods.py`: Runnable demo covering slicing, immutability, whitespace/case cleanup, `split`/`join`, `removesuffix`, f-string alignment, palindromes, and slug generation.
+- `string_methods.md`: 10-section study notes on Python strings, `.strip` vs `.removesuffix` trap, and practice Q&As.
 - `comprehensions.py`: Practical demonstrations of list, dictionary, set, and generator comprehensions, nested loops, and an automated student report card builder.
 - `comprehensions.md`: 10-section study notes on Python comprehensions, memory trade-offs, pitfalls, and practice Q&As.
 
 ## How to Run
 ```bash
 python list_operations.py
+python string_methods.py
 python comprehensions.py
 ```

@@ -109,6 +109,8 @@ python-learning-journey/
 │   ├── set_operations.py
 │   ├── dictionaries_in_python.md
 │   ├── dict_operations.py
+│   ├── string_methods.md
+│   ├── string_methods.py
 │   ├── comprehensions.md
 │   └── comprehensions.py
 ├── Chapter 6 - Object-Oriented Programming (OOP)/
