@@ -92,6 +92,8 @@ python-learning-journey/
 │   ├── decorators.md
 │   ├── regular_expressions.py
 │   ├── regular_expressions.md
+│   ├── collections_module.py
+│   ├── collections_module.md
 │   ├── pattern.py
 │   ├── dsa.py
 │   ├── OoPs.py
