@@ -96,6 +96,8 @@ python-learning-journey/
 │   ├── regular_expressions.md
 │   ├── collections_module.py
 │   ├── collections_module.md
+│   ├── itertools_module.py
+│   ├── itertools_module.md
 │   ├── pattern.py
 │   ├── dsa.py
 │   ├── OoPs.py
