@@ -11,6 +11,7 @@ This chapter covers the foundations of Object-Oriented Programming (OOP): classe
 - Abstraction: Abstract Base Classes (`ABC`) and `@abstractmethod`
 - Inheritance: Single, Multiple, Multilevel, and the `super()` function
 - Polymorphism: Method overriding, duck typing, and operator overloading
+- Magic / Dunder Methods: `__str__`, `__repr__`, `__add__`, `__eq__`, `__lt__`, `__len__`, `__getitem__`, `__call__`, and `@dataclass` (`dunder_magic_methods.py`)
 
 ## Files in this Chapter
 - `Staticvar.py`: Classroom practice on static variable modifications and local variable scope isolation.
@@ -36,6 +37,8 @@ This chapter covers the foundations of Object-Oriented Programming (OOP): classe
 - `abstraction.py`: Designing contracts with `ABC` and enforced abstract methods.
 - `inheritance.py`: Single, multiple, multilevel inheritance, and `super()`.
 - `polymorphism.py`: Method overriding and polymorphic function dispatch.
+- `dunder_magic_methods.py`: Operator overloading (`Vector2D`), container dunders (`Playlist`), callable objects (`__call__`), and `@dataclass`.
+- `dunder_magic_methods.md`: 10-section study guide covering `__str__` vs `__repr__`, `NotImplemented`, pitfalls, and practice Q&As.
 - `oop_advantages.md`: 10-section study notes on OOP concepts, advantages, and practice Q&A.
 - `oop_principles.md`: 10-section comprehensive guide on the 4 pillars with diagrams and questions.
 

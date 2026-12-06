@@ -143,7 +143,9 @@ python-learning-journey/
 │   ├── encapsulation.py
 │   ├── abstraction.py
 │   ├── inheritance.py
-│   └── polymorphism.py
+│   ├── polymorphism.py
+│   ├── dunder_magic_methods.py
+│   └── dunder_magic_methods.md
 ├── Chapter 7 - File Handling & Exception Handling/
 │   ├── README.md
 │   ├── exception_handling.md
