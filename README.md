@@ -165,10 +165,12 @@ python-learning-journey/
     ├── numpy_introduction.md
     ├── numpy_2d_and_shapes.md
     ├── numpy_operations.md
+    ├── numpy_reshaping_and_splitting.md
     ├── numpy_basics.py
     ├── array_creation.py
     ├── two_dimensional_arrays.py
-    └── numpy_operations.py
+    ├── numpy_operations.py
+    └── numpy_reshaping_and_splitting.py
 ```
 
 ---
