@@ -117,6 +117,8 @@ python-learning-journey/
 │   ├── dict_operations.py
 │   ├── string_methods.md
 │   ├── string_methods.py
+│   ├── sorting_and_key_functions.md
+│   ├── sorting_and_key_functions.py
 │   ├── comprehensions.md
 │   └── comprehensions.py
 ├── Chapter 6 - Object-Oriented Programming (OOP)/
