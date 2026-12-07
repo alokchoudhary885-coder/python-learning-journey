@@ -163,7 +163,9 @@ python-learning-journey/
 │   ├── csv_handling.md
 │   ├── csv_handling.py
 │   ├── os_and_pathlib.md
-│   └── os_and_pathlib.py
+│   ├── os_and_pathlib.py
+│   ├── logging_module.md
+│   └── logging_module.py
 └── Chapter 8 - NumPy/
     ├── README.md
     ├── numpy_introduction.md

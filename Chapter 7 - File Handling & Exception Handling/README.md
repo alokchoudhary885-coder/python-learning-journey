@@ -10,6 +10,7 @@ This chapter covers robust error handling with exceptions and managing persisten
 - File Handling: `open()`, reading, writing, appending, pointer navigation (`tell`/`seek`), and `with` context managers
 - JSON and CSV processing (`json.dump`/`load`, `csv.reader`/`DictWriter`)
 - File system automation with `os`, `os.path`, and `pathlib.Path` (recursive `rglob`, metadata `stat()`, safe temp workspaces)
+- Application Logging (`logging` module): severity levels, `StreamHandler` & `FileHandler`, custom formatters, and `logger.exception()` (`logging_module.py`)
 
 ## Files in this Chapter
 - `file_handling.py`: Demonstrates file modes ('r', 'w', 'a'), line-by-line streaming, pointer manipulation (tell/seek), and cleanup.
@@ -24,6 +25,8 @@ This chapter covers robust error handling with exceptions and managing persisten
 - `advanced_exception_handling.md`: 10-section advanced guide on exception chaining, assertions vs validation, context manager protocol, common pitfalls, and practice Q&As.
 - `os_and_pathlib.py`: Cross-platform path joining, decomposition, `mkdir`, `read_text`/`write_text`, recursive `rglob`, and extension breakdown inside `TemporaryDirectory`.
 - `os_and_pathlib.md`: 10-section guide comparing `os`/`os.path` and modern `pathlib.Path` with practice Q&As.
+- `logging_module.py`: Demonstrates log levels, custom formatters, dual console+file handlers, `logger.exception()` tracebacks, and safe Windows file cleanup.
+- `logging_module.md`: 10-section guide on production Python logging, lazy formatting, handler filtering, pitfalls, and practice Q&As.
 
 ## How to Run
 ```bash
