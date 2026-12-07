@@ -98,6 +98,8 @@ python-learning-journey/
 │   ├── collections_module.md
 │   ├── itertools_module.py
 │   ├── itertools_module.md
+│   ├── closures_and_nonlocal.py
+│   ├── closures_and_nonlocal.md
 │   ├── pattern.py
 │   ├── dsa.py
 │   ├── OoPs.py

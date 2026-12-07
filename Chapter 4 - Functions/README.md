@@ -6,6 +6,7 @@ This chapter provides a comprehensive exploration of Python functions, functiona
 - Function definition (`def`) and return statements
 - **Types of Arguments:** Positional, Keyword, Default, `*args`, and `**kwargs`
 - **Variable Scope:** Local vs Global variables, variable shadowing, and the `global` keyword
+- **Closures & LEGB Scope:** Lexical closures, `__closure__` inspection, `nonlocal` state, and loop late-binding fixes (`closures_and_nonlocal.py`)
 - **Function Aliasing:** Treating functions as first-class objects
 - **Nested Functions:** Inner helper functions and scope encapsulation
 - **Ternary Operator:** Conditional expressions (`x if condition else y`)
@@ -73,10 +74,12 @@ This chapter provides a comprehensive exploration of Python functions, functiona
 - `regular_expressions.py`: Practical guide to Python's `re` module (`search`, `match`, `fullmatch`, `findall`, named groups, `sub`, `split`, email/phone validation).
 - `collections_module.py`: Guide to `Counter`, `defaultdict`, `namedtuple`, `deque`, and `ChainMap` with a log analyzer example.
 - `itertools_module.py`: Guide to infinite iterators, combinatorics (`product`, `permutations`, `combinations`), `accumulate`, `chain`, `compress`, and `groupby`.
+- `closures_and_nonlocal.py`: Deep dive into LEGB scope resolution, closures, `nonlocal` stateful factories, and late-binding loop fixes.
 - `assignment.py`: Nine progressive practical assignments covering all concepts with solutions.
 
 ### Topic-Specific Study & Revision Notes
 - `notes.md`: Chapter-wide synthesis notes and index.
+- `closures_and_nonlocal.md`: 10-section guide to LEGB scope, `nonlocal` vs `global`, late-binding pitfalls, and practice Q&As.
 - `itertools_module.md`: 10-section guide to `itertools` lazy pipelines, sorting before `groupby`, pitfalls, and practice Q&As.
 - `collections_module.md`: 10-section guide to `collections` containers, $O(1)$ `deque` advantages, pitfalls, and practice Q&As.
 - `regular_expressions.md`: 10-section complete guide on regex metacharacters, raw strings, greedy vs lazy quantifiers, and practice Q&As.
